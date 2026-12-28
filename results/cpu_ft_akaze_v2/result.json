@@ -1,0 +1,32 @@
+{
+  "model": "cpu_ft_akaze_v2",
+  "group": "FEAT",
+  "stage": "S-run",
+  "metric": "MMA_3px",
+  "value": 0.9442375684085367,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.2017
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-28 16:26:38",
+  "extra": {
+    "mma3": 0.9442375684085367,
+    "shuffled": 0.0017184209636503932,
+    "matches": 704.85,
+    "real_pair_inlier": 0.6113179800567801,
+    "orb_mma3": 0.9360316570567979,
+    "orb_real_pair_inlier": 0.5663300099966142,
+    "repeat_diff": 0.0,
+    "opencv": "4.14.0",
+    "seed": 777,
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.002,
+  "end": "2026-12-28 16:26:46"
+}
